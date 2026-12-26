@@ -1,0 +1,4 @@
+# Aniket Universal Typer Laptop Receiver
+# The core receiver uses Python 3.8+ Standard Library (zero mandatory external dependencies).
+# Optional dependencies for extended environments:
+# evdev>=1.6.0  # Optional alternative Linux evdev wrapper
